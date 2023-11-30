@@ -8,7 +8,7 @@ individuele score voor elke stakeholder.
 
 het moet niet om de medewerker gaan , maar over de leveranciers, top klanten, stakeholders
 
-als iets niet gaat werken michel gewoon hammeren dat het anders moet of het niet kan.
+als iets niet gaat werken michel gewoon hameren dat het anders moet of het niet kan.
 
 Doe je een uitwerking van een vragenlijst/data, dan moet je het volledig uitwerken met formules.
 
